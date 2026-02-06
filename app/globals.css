@@ -16,19 +16,22 @@ body {
 
 @layer utilities {
   .btn_white { 
-    @apply  border-white bg-white px-8 py-3 text-green-50
+    /* Substituído text-blue-50 por um tom neutro ou o novo azul */
+    @apply border-white bg-white px-8 py-3 text-[#010831]
   }
-  .btn_white_text  { 
-    @apply  border-white bg-white px-8 py-3 text-gray-90
+  .btn_white_text { 
+    @apply border-white bg-white px-8 py-3 text-gray-90
   }
-  .btn_green  { 
-    @apply  border-green-50 bg-green-50 px-8 py-5 text-white
+  .btn_blue { 
+    /* Substituído o verde principal pelo azul do logo */
+    @apply border-[#010831] bg-[#010831] px-8 py-5 text-white
   }
-  .btn_dark_green { 
-    @apply  bg-green-90 px-8 py-4 text-white transition-all hover:bg-black
+  .btn_dark_blue { 
+    /* Substituído bg-blue-90 pelo azul escuro */
+    @apply bg-[#010831] px-8 py-4 text-white transition-all hover:bg-black
   }
-  .btn_dark_green_outline  { 
-    @apply border-gray-20 bg-green-90 px-8 py-5 text-white
+  .btn_dark_blue_outline { 
+    @apply border-gray-20 bg-[#010831] px-8 py-5 text-white
   }
   
   .max-container {
@@ -141,7 +144,7 @@ body {
 
   /* Get App */
   .get-app {
-    @apply max-container relative flex w-full  flex-col justify-between gap-32 overflow-hidden bg-green-90 bg-pattern bg-cover bg-center bg-no-repeat px-6 py-12 text-white sm:flex-row sm:gap-12 sm:py-24 lg:px-20 xl:max-h-[598px] 2xl:rounded-5xl;
+    @apply max-container relative flex w-full flex-col justify-between gap-32 overflow-hidden bg-[#010831] bg-pattern bg-cover bg-center bg-no-repeat px-6 py-12 text-white sm:flex-row sm:gap-12 sm:py-24 lg:px-20 xl:max-h-[598px] 2xl:rounded-5xl;
   }
 }
 

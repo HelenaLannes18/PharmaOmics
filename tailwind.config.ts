@@ -8,9 +8,9 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        green: {
-          50: '#30AF5B',
-          90: '#292C27',
+        blue: {
+          50: '#71E3FF',
+          90: '#010831',
         },
         gray: {
           10: '#EEEEEE',
@@ -21,9 +21,6 @@ module.exports = {
         },
         orange: {
           50: '#FF814C',
-        },
-        blue: {
-          70: '#021639',
         },
         yellow: {
           50: '#FEC601',
@@ -46,6 +43,21 @@ module.exports = {
       },
       borderRadius: {
         '5xl': '40px',
+      },
+      // ADICIONE ISSO AQUI:
+      keyframes: {
+        shimmer: {
+          '100%': { transform: 'translateX(100%)' },
+        },
+        float: {
+          '0%, 100%': { transform: 'translateY(0)' },
+          '50%': { transform: 'translateY(-10px)' },
+        }
+      },
+      animation: {
+        'shimmer': 'shimmer 1.5s infinite',
+        'float': 'float 6s ease-in-out infinite',
+        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite', // Opcional, para o blob
       },
     },
   },
