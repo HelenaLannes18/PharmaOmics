@@ -87,7 +87,7 @@ const CaseCard = ({ gradientFrom, gradientTo, title, subtitle, stat, icon, bgIma
 
 const ClinicalCases = () => {
   return (
-    <section className="2xl:max-container relative flex flex-col py-10 lg:mb-10 lg:py-20 xl:mb-20 bg-white overflow-hidden">
+    <section id="clinacalcases" className="2xl:max-container relative flex flex-col py-10 lg:mb-10 lg:py-20 xl:mb-20 bg-white overflow-hidden">
 
       {/* Título da Seção (Novo) */}
       <div className="padding-container max-container mb-12">
@@ -149,10 +149,10 @@ const ClinicalCases = () => {
               <span className="text-white font-bold">Pharma.omics</span> provides the biological compass you need—transforming genetic data into clear, safe clinical pathways.
             </p>
 
-            <button className="flex items-center gap-2 text-[#3A7BD5] font-bold hover:text-white transition-colors group-hover:translate-x-2 duration-300">
+            <a href="/methodology" className="flex items-center gap-2 text-[#3A7BD5] font-bold hover:text-white transition-colors group-hover:translate-x-2 duration-300">
               Discover our methodology
               <span className="text-xl">→</span>
-            </button>
+            </a>
           </div>
 
           {/* Elemento Decorativo (Círculos concêntricos) */}

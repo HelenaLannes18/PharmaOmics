@@ -88,7 +88,7 @@ const VerticalDnaVisual = () => (
 
 const About = () => {
   return (
-    <section className="flexCenter flex-col overflow-hidden bg-white py-20 lg:py-32 relative">
+    <section id="about" className="flexCenter flex-col overflow-hidden bg-white py-20 lg:py-32 relative">
 
       {/* Background Decorativo Global */}
       <div className="absolute top-0 right-0 w-[50%] h-full bg-gradient-to-l from-blue-50 to-transparent opacity-60 z-0"></div>
@@ -129,9 +129,13 @@ const About = () => {
             </div>
 
             <div className="flex gap-4 pt-4">
-              <button className="px-8 py-4 rounded-full bg-[#0F2A44] text-white font-semibold hover:bg-[#2e7c80] transition-colors shadow-lg shadow-blue-900/10">
+              {/* Troque <button> por <a> */}
+              <a
+                href="/"
+                className="px-8 py-4 rounded-full bg-[#0F2A44] text-white font-semibold hover:bg-[#2e7c80] transition-colors shadow-lg shadow-blue-900/10 cursor-pointer flex items-center justify-center"
+              >
                 Read our story
-              </button>
+              </a>
             </div>
           </div>
 
@@ -149,9 +153,9 @@ const About = () => {
                 <IconUsers />
               </div>
               <div>
-                <p className="text-xs text-gray-400 font-bold uppercase tracking-wider">Impact</p>
-                <p className="text-2xl font-bold text-[#0F2A44]">10k+</p>
-                <p className="text-xs text-gray-400">Patients Analyzed</p>
+                <p className="text-xs text-gray-400 font-bold uppercase tracking-wider">Precision</p>
+                <p className="text-2xl font-bold text-[#0F2A44]">99%</p>
+                <p className="text-xs text-gray-400">Variant Detection</p>
               </div>
             </div>
 

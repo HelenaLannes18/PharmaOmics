@@ -22,7 +22,7 @@ const IconCheck = () => (
 const GetApp = () => {
   return (
     // MUDANÇA PRINCIPAL: bg-[#0F2A44] aplicado na SECTION inteira
-    <section className="flexCenter w-full flex-col py-20 lg:py-32 bg-[#0F2A44] relative overflow-hidden">
+    <section id="getapp" className="flexCenter w-full flex-col py-20 lg:py-32 bg-[#0F2A44] relative overflow-hidden">
 
       {/* Background Gradients (Agora globais na seção) */}
       <div className="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none z-0">

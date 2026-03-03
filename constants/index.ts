@@ -4,7 +4,7 @@ export const NAV_LINKS = [
   { href: '#about', key: 'about', label: 'About Us' },
   { href: '#vision', key: 'vision', label: 'Vision' },
   { href: '#values', key: 'values', label: 'Values' },
-  { href: 'mailto:pharmaomics@gmail.com', key: 'contact', label: 'Contact' },
+  { href: '#contact', key: 'contact', label: 'Contact' },
 ];
 
 // FOOTER SECTION
@@ -21,7 +21,7 @@ export const FOOTER_LINKS = [
   {
     title: 'Support',
     links: [
-      { label: 'Request Demo', href: 'mailto:pharmaomics@gmail.com' },
+      { label: 'Request Demo', href: "#contact" },
       { label: 'Privacy Policy', href: '/' }, // Placeholder
       { label: 'Terms of Service', href: '/' }, // Placeholder
     ],

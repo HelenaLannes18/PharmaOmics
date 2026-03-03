@@ -18,7 +18,7 @@ const IconMolecule = ({ className }: { className?: string }) => (
 
 const Vision = () => {
     return (
-        <section className="relative py-24 bg-[#0F2A44] overflow-hidden">
+        <section id="vision" className="relative py-24 bg-[#0F2A44] overflow-hidden">
 
             {/* Background Effects (Glows) */}
             <div className="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none">

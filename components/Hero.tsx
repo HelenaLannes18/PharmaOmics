@@ -16,7 +16,7 @@ const IconCheckCircle = () => (
 
 const Hero = () => {
   return (
-    <section className="relative overflow-hidden bg-white pt-10 pb-20 lg:pt-20 lg:pb-32">
+    <section id="home" className="relative overflow-hidden bg-white pt-10 pb-20 lg:pt-20 lg:pb-32">
 
       {/* Background Decorativo (Grid e Glow) */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]"></div>
@@ -56,7 +56,7 @@ const Hero = () => {
               <div className="absolute -inset-0.5 bg-gradient-to-r from-[#2e7c80] to-[#3A7BD5] rounded-full blur opacity-30 group-hover:opacity-60 transition duration-200"></div>
 
               <a
-                href="mailto:pharmaomics@gmail.com?subject=Demo%20Request%20-%20Pharma.omics&body=Hello,%20I%20would%20like%20to%20request%20a%20demo%20of%20the%20Pharma.omics%20platform."
+                href="#contact"
                 className="relative w-full sm:w-auto px-8 py-4 bg-[#0F2A44] rounded-full text-white font-bold hover:bg-[#1a3b5c] transition-all flex items-center justify-center gap-2 cursor-pointer"
               >
                 Request Demo

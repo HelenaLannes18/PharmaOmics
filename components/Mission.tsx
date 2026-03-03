@@ -31,7 +31,7 @@ const IconActivity = () => (
 const Mission = () => {
     return (
         // BACKGROUND: Usando o tom claro da paleta (#D9E6F5) como base com um gradiente suave para branco
-        <section className="relative flex-col flexCenter overflow-hidden bg-gradient-to-b from-white via-[#D9E6F5]/30 to-[#D9E6F5]/50 py-24">
+        <section id="mission" className="relative flex-col flexCenter overflow-hidden bg-gradient-to-b from-white via-[#D9E6F5]/30 to-[#D9E6F5]/50 py-24">
 
             {/* Elemento Decorativo de Fundo (Blur) - Cores da Paleta */}
             <div className="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none z-0">
@@ -69,9 +69,9 @@ const Mission = () => {
 
                     {/* Botão de Chamada (Opcional, mas melhora UX) */}
                     <div className="mt-4">
-                        <button className="px-8 py-4 rounded-full bg-[#0F2A44] text-white font-semibold hover:bg-[#3A7BD5] transition-all duration-300 shadow-lg shadow-blue-900/20">
+                        <a href="/discover" className="px-8 py-4 rounded-full bg-[#0F2A44] text-white font-semibold hover:bg-[#3A7BD5] transition-all duration-300 shadow-lg shadow-blue-900/20">
                             Discover our technology
-                        </button>
+                        </a>
                     </div>
                 </div>
 

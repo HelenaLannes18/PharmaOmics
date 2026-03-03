@@ -42,7 +42,7 @@ const PharmaLogoLight = () => {
 const Footer = () => {
   return (
     // MUDANÇA: bg-[#0F2A44] -> bg-white e adicionei border-t para separar do conteúdo
-    <footer className="flexCenter mb-10 bg-white pt-20 pb-10 border-t border-gray-100">
+    <footer id="contact" className="flexCenter mb-10 bg-white pt-20 pb-10 border-t border-gray-100">
       <div className="padding-container max-container flex w-full flex-col gap-14">
 
         <div className="flex flex-col items-start justify-center gap-[10%] md:flex-row">
